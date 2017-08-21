@@ -8,6 +8,10 @@
  
 ![createRelease](http://i.imgur.com/E3WS5FU.png)
 
-- assign each backlog into the release using sidebar
+- assign each backlog into the release using sidebar 
 
 ![assigntorelease](http://i.imgur.com/ufkz7yX.png)
+
+or during creation of new backlog
+
+![assigntorealease 1](http://i.imgur.com/d2Z0qqb.png)
