@@ -12,6 +12,6 @@
 - **Collaboration** (Invite co-worker into project)
 
 #### Technology
-- Front-end : AngularJS framework, CSS3, HTML5, JQuery
+- Front-end : AngularJS framework, CSS3, HTML5, JQuery and Javascript
 - Back-end : PHP under AMPPS software
 - Database: MySQL
