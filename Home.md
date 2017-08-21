@@ -13,5 +13,5 @@
 
 #### Technology
 - Front-end : AngularJS framework, CSS3, HTML5, JQuery and Javascript
-- Back-end : PHP under AMPPS software
+- Back-end : PHP (without framework :\) 
 - Database: MySQL
